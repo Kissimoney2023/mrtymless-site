@@ -66,3 +66,8 @@ footer img{height:48px;width:auto}
 footer .links{display:flex;flex-wrap:wrap;gap:24px;font-size:14px}
 footer small{color:var(--muted);font-size:13px}
 @media(max-width:700px){.wrap{padding:56px 24px}nav,.latest,footer{padding-left:24px;padding-right:24px}.hero-inner{padding:48px 24px}.hero-logo{width:170px}.hero{min-height:560px;background:linear-gradient(180deg,rgba(10,10,10,.8) 0%,rgba(10,10,10,.85) 100%),url(assets/photos/hero.jpg) 60% center/cover no-repeat}nav .links{gap:16px;font-size:12px}}
+
+.yt3{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:20px}
+.yt2{display:grid;grid-template-columns:repeat(auto-fill,minmax(360px,1fr));gap:20px}
+#street .reels{margin-top:32px}
+#street h3.sub{margin-top:56px}
