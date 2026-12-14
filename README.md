@@ -1,15 +1,9 @@
 # Mr.tymless official website
 
-Static site (no build step): `index.html`, `styles.css`, `assets/`.
+Static site (no build step): `index.html`, `styles.css`, `assets/`. Deployed by Vercel on every push to `main`.
 
-## Deploy on Vercel
-1. Put this folder in a GitHub repository.
-2. On Vercel: New Project, Import the repository. Framework preset: Other. No build command, output directory is the root.
-3. Add the domain in the project settings once the artist owns it.
-
-## Before going live: replace every [bracket] placeholder
-- Texts: biography, release titles, dates, quote, booking email.
-- Links: Spotify, Apple Music, YouTube, Instagram, Facebook, TikTok, press kit.
-- Images: portrait and cover art (put files in `assets/`, replace the grey boxes).
-- Videos: replace each grey video box with the YouTube iframe shown in the comment.
-- Booking form: set `action` to a form service address.
+## Still open
+- Booking form opens the visitor's email app (mailto). Swap for a form service (e.g. Formspree) when wanted.
+- Domain: add it in the Vercel project settings once bought.
+- Press kit and quotes: add a Press section when they exist.
+- Biography is a first draft from known facts; the artist should approve it.
