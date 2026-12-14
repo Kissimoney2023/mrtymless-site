@@ -71,3 +71,4 @@ footer small{color:var(--muted);font-size:13px}
 .yt2{display:grid;grid-template-columns:repeat(auto-fill,minmax(360px,1fr));gap:20px}
 #street .reels{margin-top:32px}
 #street h3.sub{margin-top:56px}
+.latest.soon{border-bottom:1px solid var(--line)}
