@@ -182,9 +182,9 @@
       <div class="eyebrow">Booking and contact</div>
       <h2>Book Mr.tymless</h2>
       <p>Live performances at concerts, festivals and events. Private bookings for parties, weddings and celebrations. Street shows and special corporate or community events. Based in Switzerland and available for events and shows.</p>
-      <p class="note"><a href="mailto:mr.tymless@gmail.com">mr.tymless@gmail.com</a> · <a href="tel:+41764937089">+41 76 493 70 89</a></p>
+      <p class="note"><a href="mailto:trulovtainments@gmail.com">trulovtainments@gmail.com</a> · <a href="tel:+41764937089">+41 76 493 70 89</a></p>
     </div>
-    <form id="booking-form" action="mailto:mr.tymless@gmail.com" method="post" enctype="text/plain">
+    <form id="booking-form" action="mailto:trulovtainments@gmail.com" method="post" enctype="text/plain">
       <input class="hp" type="text" name="company" tabindex="-1" autocomplete="off" aria-hidden="true">
       <input type="text" name="name" placeholder="Your name" required>
       <input type="email" name="email" placeholder="Email" required>
@@ -208,7 +208,7 @@ document.getElementById('booking-form').addEventListener('submit',function(e){
   var f=e.target;
   if(f.company.value){return;}
   var body='Name: '+f.name.value+'\nEmail: '+f.email.value+'\nEvent date and place: '+f.event.value+'\n\n'+f.message.value;
-  window.location.href='mailto:mr.tymless@gmail.com?subject='+encodeURIComponent('Booking request from '+f.name.value)+'&body='+encodeURIComponent(body);
+  window.location.href='mailto:trulovtainments@gmail.com?subject='+encodeURIComponent('Booking request from '+f.name.value)+'&body='+encodeURIComponent(body);
 });
 </script>
 <script>
