@@ -17,6 +17,14 @@
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+<div id="enter" role="dialog" aria-label="Enter website">
+  <img src="assets/mrtymless-logo.png" alt="Mr.tymless">
+  <button id="enterBtn" type="button">Tap to enter</button>
+  <small>Sound on &#9835;</small>
+</div>
+<button id="musicBtn" type="button" aria-label="Pause music" hidden>&#10074;&#10074;</button>
+<audio id="hook" src="assets/audio/hook.mp3" loop preload="auto"></audio>
+
 
 <nav>
   <a href="#top"><img src="assets/mt-monogram.png" alt="Mr.tymless MT monogram"></a>
@@ -202,6 +210,20 @@ document.getElementById('booking-form').addEventListener('submit',function(e){
   var body='Name: '+f.name.value+'\nEmail: '+f.email.value+'\nEvent date and place: '+f.event.value+'\n\n'+f.message.value;
   window.location.href='mailto:mr.tymless@gmail.com?subject='+encodeURIComponent('Booking request from '+f.name.value)+'&body='+encodeURIComponent(body);
 });
+</script>
+<script>
+(function(){
+var e=document.getElementById('enter'),b=document.getElementById('enterBtn'),m=document.getElementById('musicBtn'),a=document.getElementById('hook');
+document.body.classList.add('locked');a.volume=.6;
+function sync(){m.innerHTML=a.paused?'&#9654;':'&#10074;&#10074;';m.setAttribute('aria-label',a.paused?'Play music':'Pause music')}
+b.addEventListener('click',function(){
+  var p=a.play();if(p&&p.catch)p.catch(function(){});
+  e.classList.add('gone');document.body.classList.remove('locked');m.hidden=false;sync();
+  setTimeout(function(){e.style.display='none'},700);
+});
+m.addEventListener('click',function(){a.paused?a.play():a.pause()});
+a.addEventListener('play',sync);a.addEventListener('pause',sync);
+})();
 </script>
 </body>
 </html>
