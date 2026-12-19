@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Mr.tymless | Official website</title>
-<meta name="description" content="Official website of Mr.tymless, singer, songwriter, producer and entertainer from Zürich: music, videos, live shows and booking. A Trulov Entertainments artist.">
+<meta name="description" data-i18n-meta content="Official website of Mr.tymless, singer, songwriter, producer and entertainer from Zürich: music, videos, live shows and booking. A Trulov Entertainments artist.">
 <meta property="og:title" content="Mr.tymless | Official website">
 <meta property="og:description" content="Spreading light through music. Listen, watch, see the next shows and book Mr.tymless.">
 <meta property="og:type" content="website">
@@ -19,8 +19,9 @@
 <body>
 <div id="enter" role="dialog" aria-label="Enter website">
   <img src="assets/mrtymless-logo.png" alt="Mr.tymless">
-  <button id="enterBtn" type="button">Tap to enter</button>
-  <small>Sound on &#9835;</small>
+  <button id="enterBtn" type="button" data-i18n="enter_tap">Tap to enter</button>
+  <small data-i18n="enter_sound">Sound on &#9835;</small>
+  <div class="lang" role="group" aria-label="Language"><button type="button" data-lang="en">EN</button><button type="button" data-lang="de">DE</button><button type="button" data-lang="fr">FR</button><button type="button" data-lang="it">IT</button></div>
 </div>
 <button id="musicBtn" type="button" aria-label="Pause music" hidden>&#10074;&#10074;</button>
 <audio id="hook" src="assets/audio/hook.mp3" loop preload="auto"></audio>
@@ -28,16 +29,17 @@
 
 <nav>
   <a href="#top"><img src="assets/mt-monogram.png" alt="Mr.tymless MT monogram"></a>
-  <div class="links"><a href="#biography">Biography</a><a href="#music">Music</a><a href="#videos">Videos</a><a href="#street">Street</a><a href="#live">Live</a><a href="#gallery">Gallery</a><a href="#booking">Booking</a></div>
+  <div class="links"><a href="#biography" data-i18n="nav_bio">Biography</a><a href="#music" data-i18n="nav_music">Music</a><a href="#videos" data-i18n="nav_videos">Videos</a><a href="#street" data-i18n="nav_street">Street</a><a href="#live" data-i18n="nav_live">Live</a><a href="#gallery" data-i18n="nav_gallery">Gallery</a><a href="#booking" data-i18n="nav_booking">Booking</a></div>
+  <div class="lang" role="group" aria-label="Language"><button type="button" data-lang="en">EN</button><button type="button" data-lang="de">DE</button><button type="button" data-lang="fr">FR</button><button type="button" data-lang="it">IT</button></div>
 </nav>
 
 <header class="hero" id="top">
   <div class="hero-inner">
     <img class="hero-logo" src="assets/mrtymless-logo.png" alt="Mr.tymless logo">
-    <div class="eyebrow">Trulov Entertainments presents</div>
-    <h1>Spreading light through music.</h1>
-    <p>Singer, songwriter, producer and entertainer from Zürich. Listen to the catalogue, watch the videos, see where he plays next and book him for your event.</p>
-    <div class="btns"><a class="btn fill" href="#music">Listen now</a><a class="btn" href="#booking">Book Mr.tymless</a></div>
+    <div class="eyebrow" data-i18n="hero_eyebrow">Trulov Entertainments presents</div>
+    <h1 data-i18n="hero_h1">Spreading light through music.</h1>
+    <p data-i18n="hero_p">Singer, songwriter, producer and entertainer from Zürich. Listen to the catalogue, watch the videos, see where he plays next and book him for your event.</p>
+    <div class="btns"><a class="btn fill" href="#music" data-i18n="listen_now">Listen now</a><a class="btn" href="#booking" data-i18n="book">Book Mr.tymless</a></div>
   </div>
 </header>
 
@@ -45,38 +47,38 @@
   <div class="latest soon">
     <img class="cover" src="assets/covers/kpokrikpo.jpg" alt="Kpokrikpo cover art" width="160" height="160">
     <div class="info">
-      <div class="eyebrow">Coming 1 January 2027</div>
+      <div class="eyebrow" data-i18n="coming">Coming 1 January 2027</div>
       <div class="title">Kpokrikpo</div>
-      <div class="meta">New single</div>
+      <div class="meta" data-i18n="new_single">New single</div>
     </div>
-    <div class="links"><a class="btn sm" href="https://open.spotify.com/artist/2DmoKAgSQ6xZzljQIwvVlp" target="_blank" rel="noopener">Follow on Spotify</a></div>
+    <div class="links"><a class="btn sm" href="https://open.spotify.com/artist/2DmoKAgSQ6xZzljQIwvVlp" target="_blank" rel="noopener" data-i18n="follow_spotify">Follow on Spotify</a></div>
   </div>
   <div class="latest">
     <img class="cover" src="assets/covers/craze.jpg" alt="Craze B4 U Craze cover art" width="160" height="160">
     <div class="info">
-      <div class="eyebrow">Latest release</div>
+      <div class="eyebrow" data-i18n="latest_release">Latest release</div>
       <div class="title">Craze B4 U Craze</div>
-      <div class="meta">November 2026 · Single</div>
+      <div class="meta" data-i18n="latest_meta">November 2026 · Single</div>
     </div>
-    <div class="links"><a class="btn sm" href="https://open.spotify.com/track/7BRhF20OuEMj3NMAQfZh0D" target="_blank" rel="noopener">Listen on Spotify</a><a class="btn sm" href="https://www.youtube.com/@mr.tymless" target="_blank" rel="noopener">YouTube</a></div>
+    <div class="links"><a class="btn sm" href="https://open.spotify.com/track/7BRhF20OuEMj3NMAQfZh0D" target="_blank" rel="noopener" data-i18n="listen_spotify">Listen on Spotify</a><a class="btn sm" href="https://www.youtube.com/@mr.tymless" target="_blank" rel="noopener">YouTube</a></div>
   </div>
 </section>
 
 <section id="biography" class="wrap row">
   <div class="portrait"><img src="assets/photos/portrait.jpg" alt="Mr.tymless performing at the lake in Zürich" loading="lazy"></div>
   <div>
-    <div class="eyebrow">Biography</div>
-    <h2>The artist behind the music</h2>
-    <p>Mr.tymless is a singer, songwriter, producer and entertainer based in Zürich, Switzerland. His message is simple: spreading light through music. Songs like Together, Let's Find Peace and Reach Out are about unity, love and getting through life side by side.</p>
-    <p>On stage he is pure energy. He plays street shows, private parties, corporate events and concerts, always with good vibes, from Zürich to Zagreb. His newest release, Craze B4 U Craze, is out now.</p>
-    <p class="note">A Trulov Entertainments artist.</p>
+    <div class="eyebrow" data-i18n="nav_bio">Biography</div>
+    <h2 data-i18n="bio_h2">The artist behind the music</h2>
+    <p data-i18n="bio_p1">Mr.tymless is a singer, songwriter, producer and entertainer based in Zürich, Switzerland. His message is simple: spreading light through music. Songs like Together, Let's Find Peace and Reach Out are about unity, love and getting through life side by side.</p>
+    <p data-i18n="bio_p2">On stage he is pure energy. He plays street shows, private parties, corporate events and concerts, always with good vibes, from Zürich to Zagreb. His newest release, Craze B4 U Craze, is out now.</p>
+    <p class="note" data-i18n="artist_of">A Trulov Entertainments artist.</p>
   </div>
 </section>
 
 <section id="music" class="band">
   <div class="wrap">
-    <div class="eyebrow">Music</div>
-    <h2>The catalogue</h2>
+    <div class="eyebrow" data-i18n="nav_music">Music</div>
+    <h2 data-i18n="music_h2">The catalogue</h2>
     <div class="grid">
       <a href="https://open.spotify.com/track/7BRhF20OuEMj3NMAQfZh0D" target="_blank" rel="noopener"><img src="assets/covers/craze.jpg" alt="Craze B4 U Craze cover" loading="lazy"><b>Craze B4 U Craze</b><small>2026 · Spotify</small></a>
       <a href="https://open.spotify.com/track/7HkMiuWr7r6Kfq7B7xIpjv" target="_blank" rel="noopener"><img src="assets/covers/iwytk.jpg" alt="I Want You to Know cover" loading="lazy"><b>I Want You to Know</b><small>2026 · Spotify</small></a>
@@ -94,13 +96,13 @@
       <a href="https://open.spotify.com/album/3aGZOpCAwQrmvJtqUbXpJ0" target="_blank" rel="noopener"><img src="assets/covers/youinmylife.jpg" alt="You in My Life cover" loading="lazy"><b>You in My Life</b><small>2024 · Spotify</small></a>
       <a href="https://open.spotify.com/album/1IbGclOlQk2UD9O3ER7UmR" target="_blank" rel="noopener"><img src="assets/covers/together.jpg" alt="Together cover" loading="lazy"><b>Together</b><small>Spotify</small></a>
     </div>
-    <div class="btns"><a class="btn fill" href="https://open.spotify.com/artist/2DmoKAgSQ6xZzljQIwvVlp" target="_blank" rel="noopener">All music on Spotify</a></div>
+    <div class="btns"><a class="btn fill" href="https://open.spotify.com/artist/2DmoKAgSQ6xZzljQIwvVlp" target="_blank" rel="noopener" data-i18n="all_music">All music on Spotify</a></div>
   </div>
 </section>
 
 <section id="videos" class="wrap">
-  <div class="eyebrow">Videos</div>
-  <h2>Watch</h2>
+  <div class="eyebrow" data-i18n="nav_videos">Videos</div>
+  <h2 data-i18n="videos_h2">Watch</h2>
   <div class="vids">
     <div class="main"><iframe class="vid" src="https://www.youtube-nocookie.com/embed/Njq8fB-J2xA" title="Mr.tymless x Lano Roy, Happiness (official video)" allow="accelerometer; encrypted-media; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>
     <div class="side">
@@ -108,9 +110,9 @@
       <iframe class="vid" src="https://www.youtube-nocookie.com/embed/uaxs7eqd5Xg" title="Mr.tymless, I Want You to Know (live)" allow="accelerometer; encrypted-media; picture-in-picture" allowfullscreen loading="lazy"></iframe>
     </div>
   </div>
-  <div class="btns"><a class="btn" href="https://www.youtube.com/@mr.tymless" target="_blank" rel="noopener">More on YouTube</a></div>
+  <div class="btns"><a class="btn" href="https://www.youtube.com/@mr.tymless" target="_blank" rel="noopener" data-i18n="more_yt">More on YouTube</a></div>
 
-  <h3 class="sub">Lyric videos</h3>
+  <h3 class="sub" data-i18n="lyric_videos">Lyric videos</h3>
   <div class="yt3">
     <iframe class="vid" src="https://www.youtube-nocookie.com/embed/ux5VXblgkUI" title="Mr.tymless, You in My Life" allow="accelerometer; encrypted-media; picture-in-picture" allowfullscreen loading="lazy"></iframe>
     <iframe class="vid" src="https://www.youtube-nocookie.com/embed/gSMdVes8Ctg" title="Mr.tymless, What I Am" allow="accelerometer; encrypted-media; picture-in-picture" allowfullscreen loading="lazy"></iframe>
@@ -120,9 +122,9 @@
 
 <section id="street" class="band">
   <div class="wrap">
-    <div class="eyebrow">Street</div>
-    <h2>Live on the street</h2>
-    <p>This is where the energy is: Zürich streets, markets and the lakeside, live in front of the crowd.</p>
+    <div class="eyebrow" data-i18n="nav_street">Street</div>
+    <h2 data-i18n="street_h2">Live on the street</h2>
+    <p data-i18n="street_p">This is where the energy is: Zürich streets, markets and the lakeside, live in front of the crowd.</p>
     <div class="reels">
     <video controls playsinline preload="none" poster="assets/video/reel7.jpg"><source src="assets/video/reel7.mp4" type="video/mp4"></video>
     <video controls playsinline preload="none" poster="assets/video/reel8.jpg"><source src="assets/video/reel8.mp4" type="video/mp4"></video>
@@ -136,7 +138,7 @@
     <video controls playsinline preload="none" poster="assets/video/reel5.jpg"><source src="assets/video/reel5.mp4" type="video/mp4"></video>
     <video controls playsinline preload="none" poster="assets/video/reel6.jpg"><source src="assets/video/reel6.mp4" type="video/mp4"></video>
     </div>
-    <h3 class="sub">Full street performances</h3>
+    <h3 class="sub" data-i18n="full_street">Full street performances</h3>
     <div class="yt2">
     <iframe class="vid" src="https://www.youtube-nocookie.com/embed/zthqTi8c57k" title="Mr.tymless, Let Her Go (live)" allow="accelerometer; encrypted-media; picture-in-picture" allowfullscreen loading="lazy"></iframe>
     <iframe class="vid" src="https://www.youtube-nocookie.com/embed/WNP-kG5DXeQ" title="Street Live Music with Strangers" allow="accelerometer; encrypted-media; picture-in-picture" allowfullscreen loading="lazy"></iframe>
@@ -146,23 +148,23 @@
     <iframe class="vid" src="https://www.youtube-nocookie.com/embed/6APJk_i_vzA" title="Mr.tymless live in Zürich Bellevue, Vol. 2" allow="accelerometer; encrypted-media; picture-in-picture" allowfullscreen loading="lazy"></iframe>
     <iframe class="vid" src="https://www.youtube-nocookie.com/embed/XoXjTygh8vw" title="Mr.tymless Sunday live" allow="accelerometer; encrypted-media; picture-in-picture" allowfullscreen loading="lazy"></iframe>
     </div>
-    <div class="btns"><a class="btn" href="https://www.youtube.com/@mr.tymless" target="_blank" rel="noopener">More on YouTube</a></div>
+    <div class="btns"><a class="btn" href="https://www.youtube.com/@mr.tymless" target="_blank" rel="noopener" data-i18n="more_yt">More on YouTube</a></div>
   </div>
 </section>
 
 <section id="live">
   <div class="wrap">
-    <div class="eyebrow">Live</div>
-    <h2 style="margin-bottom:32px">Upcoming shows</h2>
-    <div class="show"><div class="date">20 Dec 2026</div><div class="what"><b>Karaoke and Bingo</b><small>Uster, Zürich</small></div></div>
-    <div class="show"><div class="date">30 Dec 2026</div><div class="what"><b>New Year's Eve</b><small>Zagreb, Croatia</small></div></div>
-    <p class="note">More dates are added here as they are confirmed.</p>
+    <div class="eyebrow" data-i18n="nav_live">Live</div>
+    <h2 style="margin-bottom:32px" data-i18n="live_h2">Upcoming shows</h2>
+    <div class="show"><div class="date" data-i18n="date1">20 Dec 2026</div><div class="what"><b data-i18n="show1">Karaoke and Bingo</b><small data-i18n="place1">Uster, Zürich</small></div></div>
+    <div class="show"><div class="date" data-i18n="date2">30 Dec 2026</div><div class="what"><b data-i18n="show2">New Year's Eve</b><small data-i18n="place2">Zagreb, Croatia</small></div></div>
+    <p class="note" data-i18n="more_dates">More dates are added here as they are confirmed.</p>
   </div>
 </section>
 
 <section id="gallery" class="wrap">
-  <div class="eyebrow">Gallery</div>
-  <h2>On stage and on the road</h2>
+  <div class="eyebrow" data-i18n="nav_gallery">Gallery</div>
+  <h2 data-i18n="gallery_h2">On stage and on the road</h2>
   <div class="gallery">
     <img src="assets/photos/g1.jpg" alt="Mr.tymless pointing at the camera at the lake in Zürich" loading="lazy">
     <img src="assets/photos/g2.jpg" alt="Mr.tymless in an orange blazer and blue hat at the microphone" loading="lazy">
@@ -179,19 +181,19 @@
 <section id="booking" class="band">
   <div class="wrap row">
     <div>
-      <div class="eyebrow">Booking and contact</div>
-      <h2>Book Mr.tymless</h2>
-      <p>Live performances at concerts, festivals and events. Private bookings for parties, weddings and celebrations. Street shows and special corporate or community events. Based in Switzerland and available for events and shows.</p>
+      <div class="eyebrow" data-i18n="booking_eyebrow">Booking and contact</div>
+      <h2 data-i18n="book">Book Mr.tymless</h2>
+      <p data-i18n="booking_p">Live performances at concerts, festivals and events. Private bookings for parties, weddings and celebrations. Street shows and special corporate or community events. Based in Switzerland and available for events and shows.</p>
       <p class="note"><a href="mailto:trulovtainments@gmail.com">trulovtainments@gmail.com</a> · <a href="tel:+41764937089">+41 76 493 70 89</a></p>
     </div>
     <form id="booking-form" action="mailto:trulovtainments@gmail.com" method="post" enctype="text/plain">
       <input class="hp" type="text" name="company" tabindex="-1" autocomplete="off" aria-hidden="true">
-      <input type="text" name="name" placeholder="Your name" required>
-      <input type="email" name="email" placeholder="Email" required>
-      <input type="text" name="event" placeholder="Event date and place">
-      <textarea name="message" placeholder="Your message" required></textarea>
-      <button class="btn fill" type="submit">Send booking request</button>
-      <small class="note" style="margin:0">This opens your email app with the request ready to send.</small>
+      <input type="text" name="name" placeholder="Your name" data-i18n-ph="ph_name" required>
+      <input type="email" name="email" placeholder="Email" data-i18n-ph="ph_email" required>
+      <input type="text" name="event" placeholder="Event date and place" data-i18n-ph="ph_event">
+      <textarea name="message" placeholder="Your message" data-i18n-ph="ph_msg" required></textarea>
+      <button class="btn fill" type="submit" data-i18n="send_req">Send booking request</button>
+      <small class="note" style="margin:0" data-i18n="form_note">This opens your email app with the request ready to send.</small>
     </form>
   </div>
 </section>
@@ -199,7 +201,7 @@
 <footer>
   <img src="assets/mt-monogram.png" alt="Mr.tymless MT monogram">
   <div class="links"><a href="https://open.spotify.com/artist/2DmoKAgSQ6xZzljQIwvVlp" target="_blank" rel="noopener">Spotify</a><a href="https://www.youtube.com/@mr.tymless" target="_blank" rel="noopener">YouTube</a><a href="https://www.instagram.com/mr.tymless" target="_blank" rel="noopener">Instagram</a><a href="https://www.facebook.com/emmey.timeless/" target="_blank" rel="noopener">Facebook</a><a href="https://www.tiktok.com/@mr._tymless" target="_blank" rel="noopener">TikTok</a></div>
-  <small>© Mr.tymless · A Trulov Entertainments artist. All rights reserved.</small>
+  <small data-i18n="footer">© Mr.tymless · A Trulov Entertainments artist. All rights reserved.</small>
 </footer>
 
 <script>
@@ -225,5 +227,6 @@ m.addEventListener('click',function(){a.paused?a.play():a.pause()});
 a.addEventListener('play',sync);a.addEventListener('pause',sync);
 })();
 </script>
+<script src="i18n.js"></script>
 </body>
 </html>
