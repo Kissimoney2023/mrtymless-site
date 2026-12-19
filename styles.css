@@ -91,7 +91,8 @@ body.locked{overflow:hidden}
 #enter .lang button:hover{background:none;color:var(--gold)}
 #enter .lang button.on,#enter .lang button.on:hover{background:var(--gold);color:#0A0A0A}
 
-.promo{max-width:300px;margin:24px auto 48px}
+.promos{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,300px));justify-content:center;gap:32px;margin:24px 0 48px}
+.promo{width:100%}
 .promo video{width:100%;aspect-ratio:464/832;object-fit:cover;background:var(--ph);border:1px solid var(--line2);display:block}
 .promo .cap{margin-top:12px;text-align:center}
 .promo .cap b{display:block;font:600 22px 'Cormorant Garamond',Georgia,serif}
