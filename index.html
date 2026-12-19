@@ -104,6 +104,10 @@
 <section id="videos" class="wrap">
   <div class="eyebrow" data-i18n="nav_videos">Videos</div>
   <h2 data-i18n="videos_h2">Watch</h2>
+  <div class="promo">
+    <video controls playsinline preload="none" poster="assets/video/iwytk-promo.jpg" aria-label="I Want You to Know, promo clip"><source src="assets/video/iwytk-promo.mp4" type="video/mp4"></video>
+    <div class="cap"><b>I Want You to Know</b><small data-i18n="promo_cap">Promo clip</small></div>
+  </div>
   <div class="vids">
     <div class="main"><iframe class="vid" src="https://www.youtube-nocookie.com/embed/Njq8fB-J2xA" title="Mr.tymless x Lano Roy, Happiness (official video)" allow="accelerometer; encrypted-media; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>
     <div class="side">
@@ -218,6 +222,7 @@ document.getElementById('booking-form').addEventListener('submit',function(e){
 (function(){
 var e=document.getElementById('enter'),b=document.getElementById('enterBtn'),m=document.getElementById('musicBtn'),a=document.getElementById('hook');
 document.body.classList.add('locked');a.volume=.6;
+var vs=document.querySelectorAll('video');for(var i=0;i<vs.length;i++){vs[i].addEventListener('play',function(){if(!a.paused)a.pause()})}
 function sync(){m.innerHTML=a.paused?'&#9654;':'&#10074;&#10074;';m.setAttribute('aria-label',a.paused?'Play music':'Pause music')}
 b.addEventListener('click',function(){
   var p=a.play();if(p&&p.catch)p.catch(function(){});
