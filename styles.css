@@ -97,3 +97,5 @@ body.locked{overflow:hidden}
 .promo .cap{margin-top:12px;text-align:center}
 .promo .cap b{display:block;font:600 22px 'Cormorant Garamond',Georgia,serif}
 .promo .cap small{color:var(--muted,#9a9a9a);letter-spacing:.08em;text-transform:uppercase;font-size:12px}
+
+.yt3 .vid.tall{aspect-ratio:9/16;max-width:320px;justify-self:center;grid-column:1/-1}
