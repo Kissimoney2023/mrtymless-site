@@ -99,3 +99,6 @@ body.locked{overflow:hidden}
 .promo .cap small{color:var(--muted,#9a9a9a);letter-spacing:.08em;text-transform:uppercase;font-size:12px}
 
 .yt3 .vid.tall{aspect-ratio:9/16;max-width:320px;justify-self:center;grid-column:1/-1}
+
+.hero-trulov{width:150px;height:150px;display:block;margin-bottom:18px}.hero .eyebrow{margin-bottom:14px}.hero-logo{margin-top:0}
+@media(max-width:700px){.hero-trulov{width:110px;height:110px}}
