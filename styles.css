@@ -74,7 +74,7 @@ footer small{color:var(--muted);font-size:13px}
 .latest.soon{border-bottom:1px solid var(--line)}
 
 #enter{position:fixed;inset:0;z-index:100;background:#0A0A0A;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:28px;transition:opacity .6s}
-#enter img{width:min(300px,70vw)}
+#enter img{width:min(300px,62vw);height:auto;aspect-ratio:1}
 #enter button{background:none;border:1px solid var(--gold);color:var(--gold);font:600 14px Inter,sans-serif;letter-spacing:.28em;text-transform:uppercase;padding:16px 38px;cursor:pointer}
 #enter button:hover{background:var(--gold);color:#0A0A0A}
 #enter small{color:var(--muted);letter-spacing:.2em;text-transform:uppercase;font-size:12px}
