@@ -17,7 +17,7 @@ p{color:var(--soft);margin:20px 0 0}
 .btn.fill{background:var(--gold);color:var(--bg)}.btn.fill:hover{background:var(--gold2)}
 .btn.sm{padding:10px 22px}
 nav{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;padding:20px 48px;border-bottom:1px solid var(--line)}
-nav img{height:44px;width:auto}
+nav img{height:56px;width:56px}
 nav .links{display:flex;flex-wrap:wrap;gap:28px;font-size:14px;letter-spacing:.12em;text-transform:uppercase}
 nav .links a{color:var(--text)}nav .links a:hover{color:var(--gold)}
 .hero{position:relative;min-height:640px;display:flex;align-items:center;background:linear-gradient(90deg,rgba(10,10,10,.92) 0%,rgba(10,10,10,.7) 45%,rgba(10,10,10,.15) 100%),url(assets/photos/hero.jpg) center/cover no-repeat}
@@ -62,7 +62,7 @@ textarea{height:120px;resize:vertical}
 form .btn{align-self:flex-start}
 .hp{position:absolute;left:-9999px}
 footer{border-top:1px solid var(--line);padding:40px 48px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px}
-footer img{height:48px;width:auto}
+footer img{height:120px;width:120px}
 footer .links{display:flex;flex-wrap:wrap;gap:24px;font-size:14px}
 footer small{color:var(--muted);font-size:13px}
 @media(max-width:700px){.wrap{padding:56px 24px}nav,.latest,footer{padding-left:24px;padding-right:24px}.hero-inner{padding:48px 24px}.hero-logo{width:170px}.hero{min-height:560px;background:linear-gradient(180deg,rgba(10,10,10,.8) 0%,rgba(10,10,10,.85) 100%),url(assets/photos/hero.jpg) 60% center/cover no-repeat}nav .links{gap:16px;font-size:12px}}
